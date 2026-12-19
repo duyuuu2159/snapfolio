@@ -1,0 +1,15 @@
+{
+  "name": "snapfolio",
+  "version": "1.0.0",
+  "description": "Make offline contact sheets and collect portable proofing decisions without uploading photos.",
+  "license": "MIT",
+  "main": "src/core.js",
+  "files": ["src/", "tools/", "index.html", "README.zh-CN.md", "docs/", "examples/"],
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "portable": "node tools/inline.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "engines": {"node": ">=20"},
+  "keywords": ["photography", "proofing", "offline", "contact-sheet", "photo-selection"]
+}

@@ -1,0 +1,9 @@
+{
+  "format": "snapfolio/review-1",
+  "album": "snapfolio-demo-1",
+  "changes": [
+    {"id": "demo-1", "note": "保留灯塔旁的小船。Keep the little boat by the lighthouse."},
+    {"id": "demo-2", "stars": 5, "picked": true},
+    {"id": "demo-5", "stars": 4, "note": "码头 · crop a little from the top."}
+  ]
+}
