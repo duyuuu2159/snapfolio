@@ -8,6 +8,8 @@ Snapfolio turns a folder’s worth of JPEG, PNG or WebP files into a local proof
 
 ![The desk with twelve original hand-coded coastal illustrations](docs/desktop-en.jpg)
 
+**Language links.** Open `snapfolio.html?lang=zh-CN` or append `?lang=en` to the editor URL to choose the initial UI language. Without a recognised value the usual default applies. The language switch stays available.
+
 ## Try it in one minute
 
 Open **index.html** in the extracted source tree, keeping `src` beside it. Or open the single-file **snapfolio.html** if you have a release. Choose **EN** at the top, or use the **…** menu on a narrow screen.

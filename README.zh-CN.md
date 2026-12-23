@@ -1,10 +1,12 @@
 # Snapfolio · 离线选片台
 
-[English](README.md) · [数据格式](docs/formats.md) · [示例评分](examples/fogbound-review.json) · [MIT](LICENSE)
+[English](README.md) · [数据格式](docs/formats.zh-CN.md) · [示例评分](examples/fogbound-review.json) · [MIT](LICENSE)
 
 **把一组照片做成可双击打开的选片册，收回一份小小的评分文件。** 摄影师可以核对差异、合并星级与留言，再输出联系表。无需服务器、账号、外部字体或联网。
 
 ![内置原创绘景《雾港漫游》](docs/desktop-zh.jpg)
+
+**指定启动语言。** 可以让审片人用中文打开选片册，作者继续用英文整理。语言参数只选择界面，不会把照片和评分一起发出去。 在浏览器地址栏给文件名加 `?lang=zh-CN`（例如 `snapfolio.html?lang=zh-CN`）或 `?lang=en`。不带参数时沿用原来的选择方式，打开后仍可切换。
 
 ## 一分钟试用
 
@@ -43,7 +45,7 @@
 
 ## 开发
 
-Node 20+，测试和单文件构建不需安装依赖。
+Node 20+，测试和单文件构建不需安装依赖。仓库的 GitHub Actions 会在 Ubuntu 与 Windows 上，使用 Node 20、22、24 分别运行测试并构建便携版；CI 使用独立输出名，不会碰已有交付文件。
 
 ```sh
 npm test

@@ -77,7 +77,10 @@
     camera:"M3 7h4l2-3h6l2 3h4v13H3zM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"
   };
   const reviewer = payload?.role === "review";
-  let lang = payload?.lang === 1 ? 1 : 0;
+  const linkedLocale = new URLSearchParams(location.search).get("lang")?.toLowerCase();
+  const linkedLanguage = ["zh", "zh-cn", "zh-hans"].includes(linkedLocale) ? "zh"
+    : linkedLocale === "en" ? "en" : null;
+  let lang = linkedLanguage ? Number(linkedLanguage === "en") : Number(payload?.lang === 1);
   let demo = !payload, dirty=false, busy=false, state, active="all", order="manual", dragging="", toastId;
   let names=payload?.names??true, cover=payload?.cover??true, printCols=payload?.printCols??3;
   let thumbSize=3, viewIDs=[], currentID="", serial=0;
