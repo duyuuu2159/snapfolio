@@ -1,3 +1,5 @@
+> **维护地址已变更。** [查看新版源码和文档](https://github.com/duyuuu2159/duyu-offline/blob/main/apps/snapfolio/README.zh-CN.md) · 本仓库保留原有版本与提交记录。
+
 # Snapfolio · 离线选片台
 
 [English](README.md) · [数据格式](docs/formats.zh-CN.md) · [示例评分](examples/fogbound-review.json) · [MIT](LICENSE)

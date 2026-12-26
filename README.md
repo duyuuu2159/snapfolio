@@ -1,3 +1,5 @@
+> **Development has moved.** [Open the maintained project](https://github.com/duyuuu2159/duyu-offline/tree/main/apps/snapfolio). This repository preserves the original versions and history.
+
 # Snapfolio
 
 [简体中文](README.zh-CN.md) · [Data model](docs/formats.md) · [Example review](examples/fogbound-review.json) · [MIT](LICENSE)
